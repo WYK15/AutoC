@@ -1,0 +1,9 @@
+Package: com.rain.autoc
+Name: AutoC
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: An awesome tool of some sort!!
+Maintainer: rainl
+Author: rainl
+Section: System
+Tag: role::hacker
